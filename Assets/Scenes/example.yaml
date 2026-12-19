@@ -1,0 +1,52 @@
+# Schema version 1 example loaded by the application; mesh/material use built-in renderer resources.
+schema_version: 1
+name: Example Scene
+entities:
+  - id: "9f4b2a1c-6d3e-4a80-9b71-2e5c8f0a1d34"
+    name: Cube
+    parent: null
+    transform:
+      position: [0.0, 0.0, 0.0]
+      rotation_degrees_xyz: [30.0, -10.0, 0.0]
+      scale: [1.0, 1.0, 1.0]
+    components:
+      mesh_renderer:
+        mesh: builtin:cube
+        material: builtin:vertex-color
+
+  - id: "2a7c1d9e-5b3f-4c60-8a12-6e9f0b4d3c21"
+    name: Camera
+    parent: null
+    transform:
+      position: [0.0, 0.0, 5.0]
+      rotation_degrees_xyz: [0.0, 0.0, 0.0]
+      scale: [1.0, 1.0, 1.0]
+    components:
+      camera:
+        primary: true
+        vertical_field_of_view_degrees: 45.0
+        near_plane: 0.1
+        far_plane: 100.0
+
+  - id: "7d3e5a1b-8c2f-4d90-a6b4-1f7e9c2d5a30"
+    name: Sun
+    parent: null
+    transform:
+      position: [0.0, 0.0, 0.0]
+      rotation_degrees_xyz: [0.0, 0.0, 0.0]
+      scale: [1.0, 1.0, 1.0]
+    components:
+      directional_light:
+        direction: [-0.5, -1.0, -0.5]
+        color: [1.0, 0.95, 0.85]
+        intensity: 1.0
+
+  - id: "4b8c2f10-8d35-4a72-9c61-7e2a5d0f3b84"
+    name: Point Light
+    transform:
+      position: [2.0, 2.0, 2.0]
+    components:
+      point_light:
+        color: [1.0, 0.8, 0.6]
+        intensity: 2.0
+        range: 6.0
