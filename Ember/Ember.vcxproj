@@ -14,7 +14,7 @@
 
   </ItemGroup>
   <PropertyGroup Label="Globals">
-    <VCProjectVersion>18.0</VCProjectVersion>
+    <VCProjectVersion>17.0</VCProjectVersion>
     <Keyword>MakeFileProj</Keyword>
     <ProjectGuid>{167e0db8-9aaa-418b-9c46-7d192f37e874}</ProjectGuid>
     <RootNamespace>Ember</RootNamespace>
@@ -26,13 +26,13 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
     <ConfigurationType>Makefile</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
-    <PlatformToolset>v145</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
     <ConfigurationType>Makefile</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
-    <PlatformToolset>v145</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
@@ -93,7 +93,7 @@
   <PropertyGroup>
     <EmberRoot>$(MSBuildProjectDirectory)\..</EmberRoot>
     <EmberBuild>$(EmberRoot)\build\vs-solution\$(Platform)</EmberBuild>
-    <EmberConfigure>cmake -S &quot;$(EmberRoot)&quot; -B &quot;$(EmberBuild)&quot; -G &quot;Visual Studio 18 2026&quot; -A $(Platform)</EmberConfigure>
+    <EmberConfigure>cmake -S &quot;$(EmberRoot)&quot; -B &quot;$(EmberBuild)&quot; -G &quot;Visual Studio 17 2022&quot; -A $(Platform)</EmberConfigure>
     <NMakeBuildCommandLine>$(EmberConfigure) &amp;&amp; cmake --build &quot;$(EmberBuild)&quot; --config $(Configuration) --target Ember</NMakeBuildCommandLine>
     <NMakeReBuildCommandLine>$(EmberConfigure) &amp;&amp; cmake --build &quot;$(EmberBuild)&quot; --config $(Configuration) --target Ember --clean-first</NMakeReBuildCommandLine>
     <NMakeCleanCommandLine>$(EmberConfigure) &amp;&amp; cmake --build &quot;$(EmberBuild)&quot; --config $(Configuration) --target clean</NMakeCleanCommandLine>
