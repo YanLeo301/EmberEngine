@@ -1,5 +1,4 @@
 # Ember
-# Ember
 
 **Ember** is a small C++20 game-engine foundation built around Vulkan 1.3. It currently renders a colored 3D cube in a resizable GLFW window and provides the beginnings of a data-driven scene system.
 
@@ -20,36 +19,6 @@ The project is intentionally focused on a clear separation between the scene lay
 - Slang shaders compiled to SPIR-V during the build
 - GPU-independent scene extraction tests
 - CMake dependency fetching for GLFW, GLM, VMA, EnTT, and yaml-cpp
-
-## Project structure
-
-```text
-.
-??? Assets/
-?   ??? Scenes/             Example YAML scenes
-?   ??? Shaders/            Slang shader source files
-??? Engine/
-?   ??? Core/               Engine lifecycle and main loop
-?   ??? Platform/           GLFW window and events
-?   ??? RenderData/         Shared mesh and material handles
-?   ??? Renderer/           Camera, render data, and Vulkan renderer
-?   ??? Scene/              Entities, transforms, extraction, and YAML loading
-??? Game/                   Application entry point
-??? tests/                  GPU-independent tests
-??? CMakeLists.txt
-??? README.md
-```
-
-The main CMake targets are:
-
-| Target | Purpose |
-| --- | --- |
-| `ember_platform` | Window creation and platform events |
-| `ember_renderer` | Vulkan renderer and frame submission |
-| `ember_scene` | Scene data, hierarchy, and serialization |
-| `ember_engine` | Engine lifecycle and main loop |
-| `Ember` | Example application |
-| `ember_render_scene_tests` | Scene and extraction tests |
 
 ## Requirements
 
