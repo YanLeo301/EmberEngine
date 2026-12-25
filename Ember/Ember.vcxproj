@@ -98,7 +98,7 @@
     <NMakeReBuildCommandLine>$(EmberConfigure) &amp;&amp; cmake --build &quot;$(EmberBuild)&quot; --config $(Configuration) --target Ember --clean-first</NMakeReBuildCommandLine>
     <NMakeCleanCommandLine>$(EmberConfigure) &amp;&amp; cmake --build &quot;$(EmberBuild)&quot; --config $(Configuration) --target clean</NMakeCleanCommandLine>
     <NMakeOutput>$(EmberBuild)\$(Configuration)\Ember.exe</NMakeOutput>
-    <NMakeIncludeSearchPath>$(EmberRoot);$(VULKAN_SDK)\Include;$(EmberBuild)\_deps\glfw-src\include;$(EmberBuild)\_deps\glm-src;$(EmberBuild)\_deps\entt-src\src;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakeIncludeSearchPath>$(EmberRoot);$(VULKAN_SDK)\Include;$(EmberBuild)\_deps\glfw-src\include;$(EmberBuild)\_deps\glm-src;$(EmberBuild)\_deps\entt-src\src;$(EmberBuild)\_deps\vulkanmemoryallocator-src\include;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
     <NMakePreprocessorDefinitions Condition="'$(Configuration)'=='Debug'">_DEBUG;_CONSOLE;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
     <NMakePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;_CONSOLE;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
     <AdditionalOptions>/std:c++20 %(AdditionalOptions)</AdditionalOptions>
