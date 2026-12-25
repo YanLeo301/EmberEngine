@@ -25,6 +25,7 @@ VertexOutput vertexMain(VertexInput input)
 {
 	VertexOutput output;
 	const float4 worldPosition = mul(transform.model, float4(input.position, 1.0));
+	// Wtf is that???
 	const float3 column0 = float3(transform.model[0][0], transform.model[1][0], transform.model[2][0]);
 	const float3 column1 = float3(transform.model[0][1], transform.model[1][1], transform.model[2][1]);
 	const float3 column2 = float3(transform.model[0][2], transform.model[1][2], transform.model[2][2]);
